@@ -7,5 +7,5 @@
 * setup
 * design model
 * construct database
-* construct modules
-* 
+* construct common modules
+* construct admin specific modules
