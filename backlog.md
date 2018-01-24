@@ -4,6 +4,9 @@
 	* student
 	* company raises request to admin
 
+* forgot password feature
+	* send details to registered mail address or mobile phone number
+
 * raise request feature
 	* company to admin for signing up
 
@@ -35,10 +38,7 @@
 	* from previously applied companies
 
 * raise request feature
-	* student to admin for any errors in applied CV (applied CV goes to verification at admin*
-
-* forgot password feature
-	* send details to registered mail address or mobile phone number
+	* student to admin for any errors in applied CV (applied CV goes to verification at admin)
 
 * auto display in news section after no waiting applications for a job post of a company
 
