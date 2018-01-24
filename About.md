@@ -1,8 +1,8 @@
 ### Stake Holders
 * Undergraduate students
 * Graduate students
-* Post grduate studenst
- (of an institution)
+* Post graduate studenst
+(of an institution)
 
 ### Backlog
 * setup
