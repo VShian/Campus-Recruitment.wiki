@@ -1,2 +1,4 @@
 ### Description
 Campus Recruitment System provides service to the potential job seekers to search for work opportunities. Students will be able to make applications online. This site will offer employers the facility both to post their vacancies and manage the resulting applications efficiently. This software also allows job providers to directly communicate with applicants and applicants will also be able to track their progress.
+
+It manages the details of the company, student, admin, and jobs. Students and companies are notified when they are being picked by a company or matching student profile respectively. The final report of every company will be posted on the wall of the homepage after being approved by admin.
